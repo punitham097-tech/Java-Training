@@ -1,18 +1,34 @@
-import java.util.Scanner;
+
 class Palindrome {
-    public static boolean isPalindrome(int[]arr){
-        Scanner sc = new Scanner(System.in);
 
-        int left =0;
-        int Right = arr.length-1;
+    public static boolean isPalindrome(int[] arr) {
 
-        while(left<Right)
-            if(arr[left]!=arr[Right]) return false;
-        {
+        int left = 0;
+        int right = arr.length - 1;
+
+        while (left < right) {
+
+            if (arr[left] != arr[right]) {
+                return false;
+            }
+
             left++;
-            Right++;
+            right--;
         }
 
-    return true;
+        return true;
+    }
+
+    public static void main(String[] args) {
+
+        int arr[] = {1, 2, 3, 2, 1};
+
+        boolean result = isPalindrome(arr);
+
+        if (result) {
+            System.out.println("Palindrome");
+        } else {
+            System.out.println("Not a Palindrome");
+        }
     }
 }
