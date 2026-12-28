@@ -1,9 +1,6 @@
-// create an class having name employee
-    // properties will be id,email,name address,phone,dept
-    // behaviour-printDetails(),is login()
 
-class Information
-{
+class Employee {
+
     int id;
     String email;
     String name;
@@ -11,32 +8,35 @@ class Information
     long phone;
     String dept;
 
-//behviour
-    boolean isLogin(boolean ans)
-    {
+    boolean isLogin(boolean ans) {
         return ans;
     }
-    void printDetails()
-    {
-        System.out.println("ID "+id);
-        System.out.println("NAme "+name);
-        System.out.println("Email "+email);
-        System.out.println("ASddress "+address);
-        System.out.println("contact "+phone);
-        System.out.println("dept"+dept);
+
+    void printDetails() {
+        System.out.println("Employee Details");
+        System.out.println("ID: " + id);
+        System.out.println("Name: " + name);
+        System.out.println("Email: " + email);
+        System.out.println("Address: " + address);
+        System.out.println("Phone: " + phone);
+        System.out.println("Department: " + dept);
     }
-}
-class Employee {
+
     public static void main(String[] args) {
-        Information i1=new Information();
-        i1.id=1;
-        i1.name="Punitha";
-        i1.address="Krishnagiri";
-        i1.email="punitha123@gmail.com";
-        i1.phone=9876598765l;
-        i1.dept="AI";
+
+        Employee i1 = new Employee();
+
+        i1.id = 1;
+        i1.name = "Punitha";
+        i1.email = "punitha123@gmail.com";
+        i1.address = "Krishnagiri";
+        i1.phone = 9876598765L;
+        i1.dept = "AI";
+
         i1.printDetails();
 
+        boolean result = i1.isLogin(true);
+
+        System.out.println("Login Status: " + result);
     }
-    
 }
